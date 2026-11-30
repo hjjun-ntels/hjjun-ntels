@@ -1,7 +1,7 @@
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,docker,ansible,jenkins,py,bash,git,github,aws&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,py,ansible,linux,bash,jenkins,git,github,docker,aws&theme=dark" />
 </p>
 
 
@@ -15,5 +15,5 @@
 ## 📊 3D Contribution Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hjjun-ntels/hjjun-ntels/output/profile-3d-contrib/profile-night-green.svg" />
+  <img src="./profile-3d-contrib/profile-night-green.svg" />
 </p>
