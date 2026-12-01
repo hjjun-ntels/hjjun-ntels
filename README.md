@@ -1,13 +1,13 @@
 
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:102d51,100:2787aa&height=220&section=header&text=Hanju%20Jeon&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%7C%20Backend%20%26%20DevOps&descSize=18&descAlignY=55&animation=fadeIn" width="100%" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:102d51,100:2787aa&height=220&section=header&text=Hanju%20Jun&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20-%20Backend%20and%20DevOps&descSize=18&descAlignY=55&v=2" />
 </p>
 
 <!-- Typing Animation -->
-<p align="center">
+<!-- <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Engineer+at+nTels;Backend+%26+DevOps;Keep+Learning%2C+Keep+Building%2C+Keep+Growing" />
-</p>
+</p> -->
 
 ## 👨‍💻 About Me
 
