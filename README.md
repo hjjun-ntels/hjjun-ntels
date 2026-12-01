@@ -118,9 +118,9 @@ DevOps 엔지니어로 성장하는 과정에서
 
 ---
 
-<p align="center">
+<!-- <p align="center">
   <i>Keep learning, keep building, keep growing.</i>
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hjjun-ntels&style=flat-square&color=blue" />
