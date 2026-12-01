@@ -14,7 +14,7 @@
 ```yaml
 [hanju@github ~]$ cat profile.yaml
 
-name: Hanju Jeon (전한주)
+name: Hanju Jun (전한주)
 birth: 1999
 location: South Korea
 
