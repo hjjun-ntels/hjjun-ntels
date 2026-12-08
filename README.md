@@ -107,18 +107,10 @@ DevOps 엔지니어로 성장하는 과정에서
 
 ---
 
-## 🐍 Contribution Snake
+## 📊 3D Contribution Graph
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hjjun-ntels/hjjun-ntels/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hjjun-ntels/hjjun-ntels/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/hjjun-ntels/hjjun-ntels/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
-<p align="center">
-  Eating my GitHub contributions, one commit at a time.
+  <img src="./profile-3d-contrib/profile-night-green.svg" />
 </p>
 
 ---
