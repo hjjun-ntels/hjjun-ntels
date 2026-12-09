@@ -112,7 +112,7 @@ DevOps 엔지니어로 성장하는 과정에서
 
 ---
 
-## 🚀 Side Projects
+## 🚀 Games
 
 ### 🌊 TORPEDO-SWEEPER
 
