@@ -99,6 +99,21 @@ DevOps 엔지니어로 성장하는 과정에서
 
 ---
 
+
+## 🚀 Side Projects
+
+### 🌊 TORPEDO-SWEEPER
+
+> A deep-sea themed Minesweeper game.
+
+심해 기뢰밭을 테마로 제작한 웹 기반 지뢰찾기 게임입니다.
+별도의 설치 없이 브라우저에서 플레이할 수 있습니다.
+
+[![Play Game](https://img.shields.io/badge/PLAY_GAME-0077B6?style=for-the-badge&logo=gamejolt&logoColor=white)](https://hjjun-ntels.github.io/TORPEDO-SWEEPER/)
+[![Source Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hjjun-ntels/TORPEDO-SWEEPER/)
+
+---
+
 ## 📊 GitHub Metrics
 
 <p align="center">
