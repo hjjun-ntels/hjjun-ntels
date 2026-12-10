@@ -95,11 +95,11 @@ DevOps 엔지니어로 성장하는 과정에서
 학습한 내용과 실습 경험을 기록하고 있습니다.
 
 <!-- BLOG-POST-LIST:START -->
+- [EP.07.1 - Build My Own Image](https://hjjun-ntels.github.io/DevOps-blog/posts/ep07-01-build-my-own-image/)
 - [EP.06.2 - The Data Must Survive &lpar;Docker Named Volume&rpar;](https://hjjun-ntels.github.io/DevOps-blog/posts/ep06-02-docker-storage2/)
 - [EP.06.1 - Where Did My Data Go?](https://hjjun-ntels.github.io/DevOps-blog/posts/ep06-01-docker-storage/)
 - [EP.05 - Docker Network](https://hjjun-ntels.github.io/DevOps-blog/posts/ep05-docker-network/)
 - [EP.04 - Nginx 컨테이너](https://hjjun-ntels.github.io/DevOps-blog/posts/ep04.md/)
-- [EP.03 - Docker 설치 및 컨테이너 실행](https://hjjun-ntels.github.io/DevOps-blog/posts/ep03/)
 <!-- BLOG-POST-LIST:END -->
 
 </details>
