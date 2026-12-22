@@ -78,6 +78,27 @@ H3 공간 인덱싱 기술을 활용한 배송 경로 시뮬레이터
 
 ---
 
+### 🌐 NetScope
+
+> IPv4 Network Scanner & Monitoring Tool
+
+인프라 운영 환경의 네트워크 통신 점검을 자동화하기 위해 개발한 IP 스캐너  
+멀티스레딩 기반의 ICMP Ping 검사를 통해 IP별 연결 상태와 응답 시간을 실시간으로 시각화하고, 검사 결과를 CSV로 내보낼 수 있습니다.
+
+**Tech Stack**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,powershell&theme=dark" height="38" />
+</p>
+
+`CustomTkinter` `Multithreading` `ICMP` `PyInstaller`
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/hjjun-ntels/netscope-ip-scanner)
+
+---
+
+---
+
 ### 🌊 TORPEDO-SWEEPER
 
 > A Deep-sea Themed Minesweeper Game
